@@ -1,1 +1,1 @@
-Ceci un gestionnaire de tache quui permettra d'ajouter, de supprimer, et de voir des tahes
+Ceci un gestionnaire de tache quui permettra d'ajouter, de supprimer, et de voir des taches
