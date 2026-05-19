@@ -17,3 +17,15 @@ class Tache :
     def ecrire(self, tache):
         with open(fichier, "w") as f:
             json.dump(tache, f, indent = 4)
+
+    def ajouter_tache(self):
+        donnees = self.lire()
+
+        if self.Tache not in donnees:
+            donnees.append(self.Tache)
+            self.ecrire(donnees)
+            return True
+
+        else:
+            print(f"la tache {self.Tache} existe déja")
+            return False
