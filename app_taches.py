@@ -3,8 +3,8 @@ import json
 fichier = "Taches.json"
 
 class Tache :
-    def __init__(self, Tache):
-        self.Tache = Tache
+    def __init__(self, tache):
+        self.Tache = tache
 
     def __str__(self):
         return self.Tache
@@ -46,3 +46,8 @@ class Tache :
         donnees = self.lire()
         for i in donnees:
             print(i)
+
+
+taches = Tache("manger")
+
+taches.ajouter_tache()
