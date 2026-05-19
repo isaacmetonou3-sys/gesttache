@@ -41,3 +41,8 @@ class Tache :
         else:
             print("cette tache n'existe pas")
             return False
+
+    def afficher_les_taches(self):
+        donnees = self.lire()
+        for i in donnees:
+            print(i)
