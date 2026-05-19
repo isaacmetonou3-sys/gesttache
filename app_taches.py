@@ -8,3 +8,12 @@ class Tache :
 
     def __str__(self):
         return self.Tache
+    
+
+    def lire(self):
+        with open(fichier, "r") as f:
+            return json.load(f)
+
+    def ecrire(self, tache):
+        with open(fichier, "w") as f:
+            json.dump(tache, f, indent = 4)
