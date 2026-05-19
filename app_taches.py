@@ -29,3 +29,15 @@ class Tache :
         else:
             print(f"la tache {self.Tache} existe déja")
             return False
+
+    def supprimer_tache(self):
+
+        donnees = self.lire()
+        if self.Tache in donnees:
+            donnees.remove(self.Tache)
+            self.ecrire(donnees)
+            return True
+
+        else:
+            print("cette tache n'existe pas")
+            return False
